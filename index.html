@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f5c4d">
+<title>ao Plan</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-titel">ao Plan</div>
+  <div class="top-sync" id="syncStatus" data-a="sync-jetzt" title="Abgleich"></div>
+</header>
+<main id="app"><p class="laden">Lädt …</p></main>
+<nav class="tabs">
+  <button data-tab="heute" class="on"><span class="ti">☀</span>Heute</button>
+  <button data-tab="woche"><span class="ti">▦</span>7 Tage</button>
+  <button data-tab="termine"><span class="ti">✎</span>Termine</button>
+  <button data-tab="mehr"><span class="ti">☰</span>Mehr</button>
+</nav>
+<div id="toast" class="toast" hidden></div>
+<script src="plan.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
